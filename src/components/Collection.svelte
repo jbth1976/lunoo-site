@@ -7,8 +7,8 @@
   <div style="max-width:1200px;margin:0 auto;padding:0 28px">
     <div use:reveal style="text-align:center;max-width:720px;margin:0 auto 56px">
       <div style="display:inline-block;background:#E7E1FB;color:#7858D8;font-weight:800;font-size:13px;letter-spacing:1px;text-transform:uppercase;padding:8px 15px;border-radius:999px">La collection</div>
-      <h2 class="h-lg" style="font-family:'Fredoka',sans-serif;font-weight:600;font-size:50px;letter-spacing:-.8px;margin:18px 0 0;line-height:1.04">Le monde merveilleux des Lunooni</h2>
-      <p style="font-size:18px;color:#51637A;line-height:1.55;margin:16px 0 0;font-weight:500">Cinq aventures à collectionner — de la forêt enchantée aux plages de la Méditerranée. Chaque tome, une nouvelle escapade.</p>
+      <h2 class="h-lg" style="font-family:'Fredoka',sans-serif;font-weight:600;font-size:50px;letter-spacing:-.8px;margin:18px 0 0;line-height:1.04">Lunoo &amp; Luna</h2>
+      <p style="font-size:18px;color:#51637A;line-height:1.55;margin:16px 0 0;font-weight:500">Six albums illustrés à lire en famille, de la forêt enchantée aux plages de la Méditerranée. <a href="https://www.amazon.fr/dp/B0CX8YHHZ6">Voir la collection complète sur Amazon</a>.</p>
     </div>
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:26px">
       {#each books as book}
